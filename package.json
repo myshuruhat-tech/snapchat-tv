@@ -1,0 +1,6 @@
+{
+  "name": "snap-spotlight-tv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Snapchat public Spotlight viewer for TV on Cloudflare Workers"
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Spotlight TV</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#0b0b0e;color:#fff;font-family:Tahoma,"Segoe UI",sans-serif}
+header{display:flex;gap:12px;align-items:center;padding:20px 32px;flex-wrap:wrap}
+h1{font-size:28px;margin:0 0 0 16px}
+input,button{font:inherit;color:#fff;background:#25262d;border:3px solid transparent;border-radius:14px;padding:12px 18px;outline:none}
+input{width:260px}
+#chips{display:flex;gap:10px;flex-wrap:wrap;padding:0 32px}
+#meta{padding:14px 32px;color:#9a9ca6;font-size:18px;min-height:30px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px;padding:8px 32px 60px}
+.card{padding:0;overflow:hidden;position:relative;aspect-ratio:9/16;background:#1c1d23}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card span{position:absolute;bottom:0;left:0;right:0;padding:8px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:16px;text-align:right}
+[data-f]:focus{border-color:#fffc00;box-shadow:0 0 0 4px rgba(255,252,0,.3);transform:scale(1.04)}
+#player{position:fixed;inset:0;background:#000;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#player[hidden]{display:none}
+#v{width:100%;height:100%;object-fit:contain;background:#000}
+#info{position:absolute;bottom:0;left:0;right:0;padding:18px 32px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:20px;text-align:center}
+</style></head><body>
+<header><h1>Spotlight</h1><input id="add" data-f placeholder="اسم الحساب (مثل nasa)"><button id="addbtn" data-f>إضافة</button></header>
+<div id="chips"></div><div id="meta"></div><div id="grid"></div>
+<div id="player" hidden><video id="v" playsinline></video><div id="info"></div></div>
+<script src="app.js"></script></body></html>
